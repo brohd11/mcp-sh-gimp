@@ -1,6 +1,6 @@
 module github.com/brohd11/mcp-sh-gimp
 
-go 1.26.4
+go 1.27.5
 
 require github.com/brohd11/mcp-sh v0.1.5
 
